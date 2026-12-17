@@ -241,6 +241,7 @@ body:has(.notebook[open]) { overflow: hidden; }
   .notebook-button { font-size: .76rem; padding: .4rem .48rem; gap: .32rem; }
   .notebook-button > span:first-of-type { text-transform: capitalize; }
   .notebook-prefix { display: none; }
+  .notebook-button .count { display: none; }
   .notebook-button svg { width: 15px; }
   .home { padding-top: 15px; }
   .hero { grid-template-columns: 1fr; border-radius: 15px; }
@@ -264,7 +265,7 @@ body:has(.notebook[open]) { overflow: hidden; }
   .mentor-segment { grid-template-columns: 1fr; gap: .2rem; }
 }
 
-@media (max-width: 365px) {
+@media (max-width: 382px) {
   .header-inner { flex-wrap: wrap; }
   .header-tools { margin-left: 0; }
 }
