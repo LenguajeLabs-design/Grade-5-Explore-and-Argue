@@ -1,0 +1,10 @@
+[
+  {"id":"recess","title":"Should students have longer recess?","theme":"School life","description":"Investigate how play, learning, and the school day fit together.","image":"recess.webp","alt":"Children play on a sunny school playground with colourful markings","status":"ready"},
+  {"id":"pets","title":"Should classrooms have pets?","theme":"Animals","description":"Consider what classroom pets need and what they might help students learn.","image":"pets.webp","alt":"A guinea pig beside classroom notebooks","status":"soon"},
+  {"id":"homework","title":"Should students have homework?","theme":"School life","description":"Explore practice, free time, and what happens after the school day ends.","image":"homework.webp","alt":"A student works with a pencil and an open notebook","status":"soon"},
+  {"id":"uniforms","title":"Should school uniforms be required?","theme":"School life","description":"Think about belonging, choice, and what students wear to school.","image":"uniforms.webp","alt":"A neatly arranged navy and white school uniform","status":"soon"},
+  {"id":"games","title":"Are video games good for children?","theme":"Technology","description":"Weigh the benefits and trade-offs of gaming.","image":"games.webp","alt":"A video game controller on a colourful desk","status":"soon"},
+  {"id":"ai","title":"Should students use AI for schoolwork?","theme":"Technology","description":"Explore when AI might help learners and when it could get in the way.","image":"ai.webp","alt":"A student looks at a tablet on a school desk","status":"soon"},
+  {"id":"zoos","title":"Should animals live in zoos?","theme":"Animals","description":"Consider animal care, conservation, and life in the wild.","image":"zoos.webp","alt":"A giraffe browses among green leaves","status":"soon"},
+  {"id":"plastic","title":"Should single-use plastic be banned?","theme":"Environment","description":"Compare convenience with the effects of plastic waste.","image":"plastic.webp","alt":"A reusable bottle next to single-use plastic cups","status":"soon"}
+]

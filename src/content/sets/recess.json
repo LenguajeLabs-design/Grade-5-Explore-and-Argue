@@ -1,0 +1,146 @@
+{
+  "resources": [
+    {
+      "id": "R01", "topicId": "recess", "section": "explore", "type": "picture", "title": "Look closely at recess",
+      "classification": "Generated illustration", "language": "en", "image": "recess.webp",
+      "alt": "Children run, jump and play together on a sunny school playground with painted lines",
+      "caption": "A playground scene for observation and discussion.",
+      "objectives": ["Build background knowledge", "Gather an initial position before reading"],
+      "activities": [
+        {"prompt": "Notice. What are the children doing? Point to one detail."},
+        {"prompt": "Think. What might students need from a recess break?"},
+        {"prompt": "Wonder. What would you ask students about their recess?"}
+      ]
+    },
+    {
+      "id": "R02", "topicId": "recess", "section": "vocabulary", "type": "glossary", "title": "Words to use as you read and talk",
+      "classification": "Teacher-created material", "language": "en", "objectives": ["Use words for school life and argument reading"],
+      "words": [
+        {"word":"recess","definition":"A break in the school day when students can play or rest.","example":"We played a game at recess.","icon":"sun","translations":{"zh-Hans":"课间休息","ko":"쉬는 시간","de":"die Schulhofpause"}},
+        {"word":"focus","definition":"To give your attention to one thing.","example":"It is easier to focus when I feel ready to learn.","icon":"target","translations":{"zh-Hans":"集中注意力","ko":"집중하다","de":"sich konzentrieren"}},
+        {"word":"claim","definition":"The main idea an author wants you to accept.","example":"Her claim is that schools should try a longer recess.","icon":"flag","translations":{"zh-Hans":"主张","ko":"주장","de":"die These"}},
+        {"word":"reason","definition":"An explanation of why someone makes a claim.","example":"One reason is that more students would have time to join a game.","icon":"light","translations":{"zh-Hans":"理由","ko":"이유","de":"der Grund"}},
+        {"word":"evidence","definition":"Information from a source that helps you judge a claim.","example":"The class survey gives evidence about what our classmates prefer.","icon":"search","translations":{"zh-Hans":"证据","ko":"근거","de":"der Beleg"}},
+        {"word":"perspective","definition":"The way someone sees an issue, shaped by their role or experience.","example":"A student and a teacher may have different perspectives.","icon":"eye","translations":{"zh-Hans":"视角","ko":"관점","de":"die Sichtweise"}},
+        {"word":"schedule","definition":"A plan that shows when things happen.","example":"The school schedule shows when recess starts.","icon":"clock","translations":{"zh-Hans":"时间表","ko":"일정표","de":"der Zeitplan"}},
+        {"word":"survey","definition":"A way to ask a group of people the same questions.","example":"Our survey asked everyone the same question about recess.","icon":"chart","translations":{"zh-Hans":"调查","ko":"설문 조사","de":"die Umfrage"}}
+      ]
+    },
+    {
+      "id": "R03", "topicId": "recess", "section": "read", "type": "article", "title": "What is recess?",
+      "classification": "Research-informed adaptation", "language": "en", "vocabulary": ["recess", "focus", "schedule"],
+      "objectives": ["Explain the purpose of recess", "Build knowledge for comparing arguments"],
+      "sources": [{"name":"Centers for Disease Control and Prevention","title":"Recess","date":"2024","url":"https://www.cdc.gov/physical-activity-education/recess/"}],
+      "readings": {
+        "entering":["Recess is a school break. Students can play, move, talk or rest.","Recess is part of the school schedule. After recess, students go back to class."],
+        "emerging":["Recess is a break in the school day. Students can choose how to spend it. Some like to run and play with friends. Others prefer to talk or rest.","The CDC explains that recess can help students move more and focus in class. Schools decide when recess fits in their schedule."],
+        "extended":["Recess gives students time to choose their own activities during the school day. A group might make up a game, while another student takes a quiet break. Adults supervise the space.","The CDC identifies benefits such as movement, attention, and learning how to play with others. School schedules and playgrounds vary. To decide whether a break should be longer, we need to know how it works for students now."]
+      },
+      "companions": {
+        "zh-Hans":{"entering":"课间休息时，学生可以玩耍、活动、聊天或休息。之后，他们回教室上课。","emerging":"课间休息让学生选择怎样度过这段时间。美国疾控中心指出，课间休息可以让学生多活动，也有助于他们在课堂上集中注意力。","extended":"课间休息时，学生可以自由选择游戏或安静休息。要判断学校是否应该延长课间休息，我们需要先了解现在的安排是否满足学生的需要。"},
+        "ko":{"entering":"쉬는 시간에는 놀거나, 몸을 움직이거나, 이야기를 나누거나 쉴 수 있어요. 그 후에는 교실로 돌아가요.","emerging":"쉬는 시간에는 무엇을 할지 스스로 고를 수 있어요. 미국 질병통제예방센터는 쉬는 시간이 신체 활동과 수업 집중에 도움이 될 수 있다고 설명해요.","extended":"쉬는 시간에 학생들은 놀이를 하거나 조용히 쉴 수 있어요. 시간을 늘릴지 결정하려면 현재의 쉬는 시간이 학생들의 필요를 얼마나 충족하는지 알아봐야 해요."},
+        "de":{"entering":"In der Pause können Kinder spielen, sich bewegen, reden oder sich ausruhen. Danach gehen sie wieder in den Unterricht.","emerging":"In der Pause entscheiden Kinder, was sie tun möchten. Die US-Gesundheitsbehörde CDC erklärt, dass Pausen Bewegung und Konzentration fördern können.","extended":"In der Schulpause können Kinder spielen oder sich in Ruhe erholen. Um über eine längere Pause zu entscheiden, sollten Schulen zuerst herausfinden, wie gut die jetzige Pause für die Kinder funktioniert."}
+      },
+      "activities": [{"prompt":"What makes recess different from a lesson?","choices":["Students choose what to do.","Every student plays the same game.","It happens after students go home."],"correct":0,"feedback":"Look for the sentence about who chooses the activity."}]
+    },
+    {
+      "id":"R04","topicId":"recess","section":"read","type":"sources","title":"Read from the original sources",
+      "classification":"Authentic published material","language":"en","objectives":["Identify who published each source and why"],
+      "sources":[
+        {"name":"Centers for Disease Control and Prevention","title":"Recess","date":"2024","url":"https://www.cdc.gov/physical-activity-education/recess/","excerpt":"Recess encourages students to be physically active with their peers.","description":"Public health guidance for schools."},
+        {"name":"American Academy of Pediatrics","title":"The Crucial Role of Recess in School: Policy Statement","date":"June 2026","url":"https://doi.org/10.1542/peds.2026-077025","excerpt":"Attention must be paid to location and design of play spaces and to training for staff that encourages equity and inclusion.","description":"Recommendations from a professional association for children’s doctors."},
+        {"name":"Romina M. Barros, Ellen J. Silver and Ruth E. K. Stein","title":"School recess and group classroom behavior","date":"February 2009","url":"https://pubmed.ncbi.nlm.nih.gov/19171606/","description":"A peer-reviewed study of U.S. children ages 8–9, using teacher ratings of class behavior."}
+      ]
+    },
+    {
+      "id":"R05","topicId":"recess","section":"read","type":"article","title":"More recess, better learning?",
+      "classification":"Research-informed adaptation","language":"en","vocabulary":["claim","reason","evidence","focus"],
+      "objectives":["Identify which reason and detail support a claim (RI.5.8)"],
+      "sources":[{"name":"American Academy of Pediatrics","title":"The Crucial Role of Recess in School: Policy Statement","date":"June 2026","url":"https://doi.org/10.1542/peds.2026-077025"}],
+      "readings":{
+        "entering":["Our school should try longer recess. More time gives students a chance to move and play.","Children’s doctors say that children need time to take a break. After the break, it may be easier to focus."],
+        "emerging":["Our school should test a longer recess. Students need time to move, play and return to class ready to focus. A very short break can end before everyone has joined a game or had a chance to rest.","The American Academy of Pediatrics recommends giving students enough time to take a real break. Our school could try a longer break for two weeks, then ask students and teachers what changed."],
+        "extended":["Our school should try extending recess if the current break ends before students can play or rest. Students lose part of each break getting to the playground and getting ready to return. A longer break could give students more time to choose an activity and settle into it.","The American Academy of Pediatrics recommends protecting daily recess and allowing enough time for students to recover their focus. That supports trying a change. A short pilot could help us collect local information on how students spend the extra time and how they feel when they return to class."]
+      },
+      "companions":{
+        "zh-Hans":{"entering":"学校可以试一试更长的课间休息。学生会有更多时间活动和玩耍，之后可能更容易集中注意力。","emerging":"文章主张学校试行延长课间休息。学生需要足够的时间活动、玩耍和休息。试行期间，可以请师生说说他们观察到的变化。","extended":"如果现在的休息时间过短，学校可以试行延长。美国儿科学会建议保障每天的休息时间。试行时，学校可收集学生如何使用额外时间和回到课堂时的感受。"},
+        "ko":{"entering":"학교는 쉬는 시간을 늘려 볼 수 있어요. 더 오래 움직이고 놀면 수업에 다시 집중하기 쉬울 수 있어요.","emerging":"글쓴이는 쉬는 시간을 늘려 보자고 해요. 학생들에게는 움직이고 놀고 쉴 시간이 필요해요. 바꿔 본 뒤 학생과 교사에게 어떤 변화가 있었는지 물어볼 수 있어요.","extended":"현재 쉬는 시간이 너무 짧다면 학교에서 시간을 늘려 볼 수 있어요. 미국소아과학회는 매일 쉬는 시간을 보장하라고 권장해요. 시험 운영 중에 학생들이 시간을 어떻게 쓰고 수업에 돌아왔을 때 어떻게 느끼는지 알아볼 수 있어요."},
+        "de":{"entering":"Die Schule könnte eine längere Pause ausprobieren. Kinder hätten mehr Zeit zum Spielen und könnten sich danach vielleicht besser konzentrieren.","emerging":"Der Text spricht sich für einen Versuch mit längerer Pause aus. Kinder brauchen Zeit zum Spielen und Ausruhen. Danach könnten Lehrkräfte und Kinder beschreiben, was sich verändert hat.","extended":"Wenn die Pause sehr kurz ist, könnte die Schule versuchsweise mehr Zeit einplanen. Der US-Kinderärzteverband empfiehlt verlässliche tägliche Pausen. Beim Versuch lässt sich beobachten, wie Kinder die zusätzliche Zeit nutzen."}
+      },
+      "activities":[{"prompt":"Which statement is the author’s claim?","choices":["Doctors work in schools.","Our school should try longer recess.","Some students play games."],"correct":1,"feedback":"Find the change the author wants the school to make."},{"prompt":"Which detail supports the idea that students need enough time to reset?","choices":["Some notebooks have lined pages.","Some schools have tall buildings.","Children’s doctors recommend giving students enough time for a real break."],"correct":2,"feedback":"Look for a detail from a named source that connects time and taking a break."}]
+    },
+    {
+      "id":"R06","topicId":"recess","section":"read","type":"article","title":"Is longer recess always better?",
+      "classification":"Research-informed adaptation","language":"en","vocabulary":["claim","evidence","perspective","schedule"],
+      "objectives":["Compare the authors’ perspectives and what each source can show (RI.5.6)"],
+      "sources":[{"name":"Barros, Silver and Stein","title":"School recess and group classroom behavior","date":"February 2009","url":"https://pubmed.ncbi.nlm.nih.gov/19171606/"}],
+      "readings":{
+        "entering":["Our school should improve recess first. We can make room for active games and quiet play.","One study found better class behavior in groups that had a real break. It did not find a clear difference between children who already had different amounts of daily recess."],
+        "emerging":["Before making recess longer, our school should make it work better for more students. A bigger play area or a quiet place to sit could help students who have trouble joining in.","One study found better classroom behavior when children had a daily break compared with little or no break. Among children already getting daily recess, the researchers found no clear difference linked to different amounts of recess. We should ask students what change would help them most."],
+        "extended":["Our school should first investigate what limits students’ choices at recess. If only one group can use the main space or students lack a quiet place to sit, the break could be hard to use even with extra minutes.","Barros and colleagues found better teacher ratings in groups with recess than in groups with little or none. For children already receiving daily breaks, differences in the time or number of breaks did not produce a statistically clear difference in the ratings. The study measured behavior through teacher ratings. It leaves room for a separate question about whether our own students would benefit from extra time, different ways to play, or both."]
+      },
+      "companions":{
+        "zh-Hans":{"entering":"文章建议先改善课间休息的安排，例如提供运动区和安静区。一项研究没有发现已经每天休息的学生之间存在明显差异。","emerging":"作者建议先让更多学生能参加自己喜欢的活动。研究发现，有课间休息的学生课堂表现较好；但在已经每天休息的学生中，不同休息时长对应的差异不明显。","extended":"作者主张先调查是什么限制了学生的活动选择。一项以教师评分为依据的研究发现，有课间休息和很少或没有休息的学生表现不同。研究没有回答本校学生最需要什么样的改变。"},
+        "ko":{"entering":"쉬는 시간을 늘리기 전에 먼저 놀이 공간과 조용히 쉴 곳을 마련하자는 글이에요. 연구에서는 이미 매일 쉬는 학생들 사이에 뚜렷한 차이를 찾지 못했어요.","emerging":"글쓴이는 더 많은 학생이 원하는 활동을 할 수 있게 하자고 해요. 연구에서는 쉬는 시간이 거의 없는 경우보다 매일 쉴 때 행동 평가가 좋았지만, 매일 쉬는 학생들 사이에서 시간에 따른 뚜렷한 차이는 없었어요.","extended":"글쓴이는 학생들의 놀이 선택을 제한하는 요인을 먼저 조사하자고 해요. 이 연구는 교사의 행동 평가를 살펴봤어요. 우리 학교에서 시간을 늘리거나 놀이 선택을 넓히는 것이 얼마나 도움이 될지는 따로 알아봐야 해요."},
+        "de":{"entering":"Die Schule sollte zuerst ihre Pause verbessern, etwa mit Platz zum Spielen und einem ruhigen Bereich. Bei Kindern mit täglicher Pause waren die Unterschiede in einer Studie nicht eindeutig.","emerging":"Der Text fordert Angebote, die mehr Kindern offenstehen. In einer Studie waren die Bewertungen des Klassenverhaltens mit täglicher Pause besser als bei kaum oder keiner Pause. Bei Kindern mit täglicher Pause zeigte sich kein eindeutiger Unterschied zwischen verschiedenen Pausenzeiten.","extended":"Der Text fragt zuerst, was Kinder bei der Wahl ihrer Pausenaktivitäten einschränkt. Die Studie stützte sich auf die Beurteilung des Klassenverhaltens durch Lehrkräfte. Welche Veränderung an unserer Schule helfen würde, müsste vor Ort untersucht werden."}
+      },
+      "activities":[{"prompt":"What does this author want the school to do first?","choices":["Remove recess from the schedule.","Investigate how to improve students’ recess choices.","Give everyone the same game to play."],"correct":1,"feedback":"Find the change the author recommends before making recess longer."}]
+    },
+    {
+      "id":"R07","topicId":"recess","section":"investigate","type":"study","title":"What can a recess study tell us?",
+      "classification":"Research-informed adaptation","language":"en","objectives":["Interpret a published statistic", "Explain the limits of a source"],
+      "sources":[{"name":"Barros, Silver and Stein","title":"School recess and group classroom behavior","date":"February 2009","url":"https://pubmed.ncbi.nlm.nih.gov/19171606/"}],
+      "content":["The researchers reported that 30% of the children ages 8–9 in their U.S. sample were in the no or minimal break group. This bar describes the study sample.","Teachers rated class behavior. Ratings were better in the group with some recess. The study found no clear rating difference between the amounts of recess among students who already had a daily break."],
+      "segments":[{"label":"No or minimal break","text":"30"},{"label":"Some recess","text":"70"}],
+      "activities":[{"prompt":"What did the researchers measure? What extra information would you need to recommend a change at your own school?"}]
+    },
+    {
+      "id":"R08","topicId":"recess","section":"discuss","type":"perspectives","title":"Look at the question through different eyes",
+      "classification":"Fictional perspectives","language":"en","objectives":["Explain how someone’s role shapes their perspective", "Respond fairly to another view"],
+      "perspectives":[
+        {"role":"Student","text":"By the time our group agrees on a game, the bell is about to ring. A longer break would give us time to play."},
+        {"role":"Teacher","text":"Some students want an active game and some want somewhere quieter. I would ask what they need before changing the timetable."},
+        {"role":"Playground supervisor","text":"I want everyone to have enough space to play safely. We could try opening another area, then see which students choose it."}
+      ]
+    },
+    {
+      "id":"R09","topicId":"recess","section":"investigate","type":"survey","title":"Run a class recess survey",
+      "classification":"Student-generated evidence","language":"en","objectives":["Collect anonymous counts", "Distinguish preference data from research on learning"],
+      "activities":[{"prompt":"Ask classmates if they would prefer a longer break, the same break, or if they are unsure. Enter totals only."},{"prompt":"Which answer had the most votes? What can this survey tell you about your class? What is still an open question?"}]
+    },
+    {
+      "id":"R10","topicId":"recess","section":"watch","type":"videos","title":"Watch and listen for a different perspective",
+      "classification":"Authentic published material","language":"en","objectives":["Identify what a speaker emphasizes", "Notice whose voice is included"],
+      "videos":[
+        {"name":"American Academy of Pediatrics","title":"Why Recess Is Essential for Student Success","date":"May 2026","url":"https://www.youtube.com/watch?v=fF7De3ioloo","summary":"A pediatrician explains why schools should protect recess as a break for children.","before":"Predict one reason a children’s doctor might give for protecting recess.","during":"Listen for one benefit the speaker mentions.","after":"Explain why the speaker thinks that benefit matters."},
+        {"name":"Edutopia","title":"Why Inclusion Matters on the Playground","date":"December 2019","url":"https://www.edutopia.org/video/why-inclusion-matters-playground/","transcriptUrl":"https://www.edutopia.org/video/why-inclusion-matters-playground/","summary":"This video shows how playing together can help children with different needs build relationships.","before":"Think of one change that could help more students join a game.","during":"Notice who plays together and what helps them take part.","after":"Compare this video’s focus with the pediatrician’s focus."}
+      ]
+    },
+    {
+      "id":"R11","topicId":"recess","section":"write","type":"mentor","title":"Anatomy of an argument",
+      "classification":"Teacher-created material","language":"en","objectives":["Name the parts of an argument", "Explain how evidence connects to a reason"],
+      "segments":[
+        {"label":"Claim","text":"Our school should try slightly longer recess for two weeks."},
+        {"label":"Reason","text":"Students need enough time to choose an activity and take a real break."},
+        {"label":"Evidence","text":"The American Academy of Pediatrics recommends giving students enough recess time to reduce stress and regain focus."},
+        {"label":"Explanation","text":"A short trial would help us see if extra time gives students a chance to play or rest before the next lesson."},
+        {"label":"Conclusion","text":"After the trial, the school should ask students and teachers what changed before making a final decision."}
+      ],
+      "sources":[{"name":"American Academy of Pediatrics","title":"The Crucial Role of Recess in School: Policy Statement","date":"June 2026","url":"https://doi.org/10.1542/peds.2026-077025"}],
+      "activities":[{"prompt":"Stretch a sentence. Complete: We could try longer recess because __, but __, so __."},{"prompt":"Add who, when, or where to make your sentence more specific."}]
+    },
+    {
+      "id":"R12","topicId":"recess","section":"write","type":"organizer","title":"Plan your own argument",
+      "classification":"Teacher-created material","language":"en","objectives":["Organize an evidence-based paragraph (W.5.1)", "Use evidence from multiple sources (RI.5.9)"],
+      "fields":[
+        {"label":"Topic sentence and claim","hint":"Our school should __ because __."},
+        {"label":"Reason and evidence","hint":"One reason is __. According to __, __."},
+        {"label":"Explain the connection","hint":"This detail supports my reason because __."},
+        {"label":"Another perspective","hint":"Some people think __. After reading __, I think __."},
+        {"label":"Concluding sentence","hint":"I recommend __."},
+        {"label":"Write your paragraph","hint":"Use your outline to write a paragraph in your own words."}
+      ],
+      "checklist":["I take a clear position.","I give a reason and name the source of my evidence.","I explain how my evidence supports my reason.","I end with a recommendation that fits my argument."]
+    }
+  ]
+}
